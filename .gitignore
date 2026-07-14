@@ -1,0 +1,20 @@
+node_modules/
+dist/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+.DS_Store
+.local/
+
+# Local workspace state and private content
+.active-book
+**/.active-book
+书稿/
+.agents/
+.codex/
+.superdesign/
+skills-lock.json
+
+# Machine-specific helper scripts
+scripts/generate-phoenix-book.mjs
+scripts/run-novel-console-screen.sh
